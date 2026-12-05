@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const tagline =
-  "Settled, not sampled: Nightshift counts real x402 agent payments on-chain, corrections in public.";
+  "0 claimed, 100% settled: Nightshift counts real x402 agent payments on-chain, corrections public.";
 
 // Gate: UTF-8 text of 1 to 100 characters; judge brief: under fifteen words.
 if (tagline.length < 1 || tagline.length > 100) {
